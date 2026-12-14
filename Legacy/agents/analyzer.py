@@ -14,7 +14,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
-from agents.llm_client import llm
+from Legacy.agents.llm_client import llm
 gemini = llm if llm.is_available else None
 if not gemini:
     print("⚠️ Agent: No LLM providers available. Running fallback mode.")
@@ -491,7 +491,7 @@ class AnalyzerAgent:
 
     async def _llm_refine_analysis(self, analysis: "AnalysisResult", sim_data: dict, symbol: str) -> "AnalysisResult":
         """Use multi-LLM to refine risk score and reasoning after deterministic analysis."""
-        from agents.llm_client import llm
+        from Legacy.agents.llm_client import llm
         if not llm.is_available:
             return analysis
 
@@ -649,7 +649,7 @@ Requirements:
 7. Sound like a researcher who reads contracts for a living"""
 
         try:
-            from agents.llm_client import llm
+            from Legacy.agents.llm_client import llm
             text = await llm.generate(
                 contents=f"{system_prompt}\n\n{user_prompt}",
                 temperature=0.85,

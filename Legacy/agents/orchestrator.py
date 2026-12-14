@@ -11,17 +11,17 @@ import asyncio
 import time
 from typing import Optional, Any, Dict
 
-from utils.publisher import EventPublisher
-from agents.watcher import WatcherAgent
-from agents.simulator import SimulatorAgent
-from agents.analyzer import AnalyzerAgent
-from agents.memory import InvestigatorAgent
-from agents.decision import DecisionAgent
-from utils.marketEngine import MarketEngine
-from agents.team_debate import run_team_debate
+from Legacy.utils.publisher import EventPublisher
+from Legacy.agents.watcher import WatcherAgent
+from Legacy.agents.simulator import SimulatorAgent
+from Legacy.agents.analyzer import AnalyzerAgent
+from Legacy.agents.memory import InvestigatorAgent
+from Legacy.agents.decision import DecisionAgent
+from Legacy.utils.marketEngine import MarketEngine
+from Legacy.agents.team_debate import run_team_debate
 
 try:
-    from agents.llm_client import llm
+    from Legacy.agents.llm_client import llm
     HAS_LLM = True
 except ImportError:
     llm = None

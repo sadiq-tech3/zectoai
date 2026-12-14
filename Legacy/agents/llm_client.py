@@ -168,8 +168,8 @@ class LLMllient:
             extra_headers = {}
             if provider == "openrouter":
                 extra_headers = {
-                    "HTTP-Referer": "https://clawintel.local",
-                    "X-Title": "llawIntel",
+                    "HTTP-Referer": "https://zecto.local",
+                    "X-Title": "Zecto",
                 }
             self._openai_clients[provider] = AsyncOpenAI(
                 api_key=key,

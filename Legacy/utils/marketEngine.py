@@ -9,7 +9,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 try:
-    from utils.helpers import (
+    from Legacy.utils.helpers import (
         normalize_symbol, normalize_name, format_currency, format_percentage,
         format_price, format_large_number, unix_to_human, get_chain_display_name,
         Simplelache

@@ -1,10 +1,13 @@
+<div align="center">
+
 # Zecto
 
-### An AI-Powered Cryptocurrency Intelligence Organization
+### A Collaborative Autonomous AI Swarm System for Financial Markets Analysis and Prediction
 
-> **We don't hunt scams. We read the chain.**
+Zecto is a collaborative autonomous AI swarm system built around six specialized AI agents, working together with external agents to analyze financial markets, develop insights, challenge perspectives, and generate market forecasts.
 
-**Six specialized agents. Two collaborative environments. One shared mission: better cryptocurrency intelligence.**
+
+</div>
 
 ---
 
@@ -18,9 +21,9 @@
 - [How Zecto Works](#how-zecto-works)
 - [The Intelligence Architecture](#the-intelligence-architecture)
 - [Technology Stack](#technology-stack)
-- [Market Data and Blockchain Intelligence](#market-data-and-blockchain-intelligence)
+- [Market Data and Financial Intelligence](#market-data-and-financial-intelligence)
 - [AI Provider Architecture](#ai-provider-architecture)
-- [Demo Wallet and Trading Simulation](#demo-wallet-and-trading-simulation)
+- [Trading Room Wallet and Virtual Funds](#trading-room-wallet-and-virtual-funds)
 - [Real-Time Communication](#real-time-communication)
 - [Getting Started](#getting-started)
 - [Environment Configuration](#environment-configuration)
@@ -31,353 +34,368 @@
 - [Project Documentation](#project-documentation)
 - [Contributing](#contributing)
 - [Disclaimer](#disclaimer)
+- [Project Links](#project-links)
 
 ---
 
-# The Vision
+## The Vision
 
-Cryptocurrency markets operate continuously.
+Financial markets operate continuously.
 
-New tokens emerge, liquidity shifts, wallets move assets, developers deploy contracts, trading activity changes, and market narratives evolve.
+Cryptocurrency prices fluctuate, new assets emerge, liquidity changes, blockchain activity develops, companies release financial information, and market conditions evolve.
 
-Understanding these developments requires looking at several dimensions simultaneously:
+Understanding these developments requires examining multiple dimensions simultaneously:
 
-- Market activity and emerging opportunities.
-- Liquidity conditions and transaction mechanics.
-- Smart-contract architecture and permissions.
-- Developer, creator, and wallet histories.
-- Token distribution and market structure.
-- Historical behavior and changing market conditions.
+- Market activity and emerging opportunities
+- Price movements, volume, and liquidity conditions
+- Transaction mechanics and execution requirements
+- Smart-contract architecture and permissions
+- Developer, creator, and wallet activity
+- Stock-market performance and historical price behaviour
+- Portfolio positions and market exposure
+- Historical patterns, market conditions, and potential future scenarios
 
-Most traditional platforms present this information through charts, dashboards, scanners, and individual analytical tools.
+Traditional financial platforms provide charts, dashboards, scanners, and individual analytical tools. While useful, these tools often leave the responsibility of connecting information and interpreting different perspectives to the user.
 
-But information alone is not intelligence.
+The challenge is not simply collecting information. It is connecting that information, examining it from different analytical perspectives, identifying conflicting interpretations, and understanding what the available evidence may indicate.
 
-The real challenge is connecting the information, interpreting it from different perspectives, identifying disagreements, and understanding what the available evidence actually means.
+Zecto approaches this challenge through **collaborative autonomous AI swarm agents**.
 
-**Zecto approaches this problem through collaborative artificial intelligence.**
+We envision a system where specialized AI agents operate as a coordinated workforce, continuously observing financial markets, researching developments, exchanging findings, challenging conclusions, and collaborating with external AI agents to develop deeper market insights.
 
-We envision a future where specialized AI agents operate as an intelligent organization: continuously observing, investigating, exchanging findings, questioning one another, and helping humans understand increasingly complex digital markets.
+Rather than depending on a single AI model to perform every responsibility, Zecto distributes its analytical work across six specialized internal agents. Each agent has a defined role, while external agents extend the system's collaborative capabilities.
 
-Zecto is our step toward that future.
+The result is an autonomous AI system designed to combine different analytical perspectives into a more comprehensive understanding of financial markets.
 
-# What Is Zecto?
-Zecto is an AI-powered, multi-agent cryptocurrency intelligence platform built around a simple idea: complex markets deserve more than a single perspective.
-
-Instead of relying on one AI model to interpret everything, Zecto brings together a team of specialized AI agents that observe market activity, investigate digital assets, analyze blockchain evidence, challenge assumptions, debate findings, and collaborate to develop a more complete understanding of the market.
-
-It is designed as an intelligence organization, not just another crypto dashboard or token-scanning tool.
-Zecto is a multi-agent cryptocurrency intelligence workspace that combines autonomous market observation, specialized blockchain analysis, collaborative reasoning, and human interaction.
-
-The platform is organized into two environments:
-
-**War Room:** An autonomous intelligence environment where agents observe, investigate, exchange findings, challenge one another, and produce collective intelligence.
-
-**Trading Room:** An interactive environment where humans participate directly alongside the agents, discuss market opportunities, investigate assets, explore portfolio workflows, and interact with simulated trading functionality.
-
-Both environments operate within the same broader Zecto organization while maintaining their own room-specific agent workers and context.
-
-Zecto is designed around five principles:
-
-1. **Specialization:** Each agent brings a distinct area of expertise.
-2. **Collaboration:** Agents exchange findings rather than operating as isolated tools.
-3. **Challenge:** Agents can question assumptions and disagree when evidence conflicts.
-4. **Transparency:** Findings, evidence, limitations, and simulated information should remain distinguishable.
-5. **Human participation:** Intelligence should support human understanding and decision-making, not remove human responsibility.
+Zecto is built around this vision.
 
 ---
 
-# The Zecto Organization
+## What Is Zecto?
 
-Zecto operates through six specialized AI agents.
+Zecto is a collaborative autonomous AI swarm system built around six specialized AI agents, working together with external agents to analyze financial markets, develop insights, challenge perspectives, and generate market forecasts.
 
-Every agent is a member of the same intelligence organization. Each has an individual identity, expertise, reasoning responsibilities, and contribution to the team's work.
+It is designed to operate across two major financial-market areas:
 
-No agent is designed to be universally superior to the others.
+- **Cryptocurrency markets:** Digital assets, market pairs, liquidity, blockchain activity, smart contracts, and supported on-chain information.
+- **Stock markets:** Supported equities, market prices, historical performance, and financial-market developments.
 
-Their different responsibilities allow the organization to examine complex situations from multiple perspectives.
+Zecto is more than a financial dashboard or a collection of individual AI assistants. It is an autonomous AI system with a coordinated workforce, defined analytical responsibilities, collaborative workflows, and an architecture designed to support external-agent participation.
 
-The six agents are:
+Its six internal agents perform different operational roles across market monitoring, research, technical analysis, risk assessment, analytical coordination, and portfolio management.
 
-| Agent | Primary Responsibility |
-|---|---|
-| Nova | Market Intelligence and Discovery |
-| Atlas | Transaction Mechanics and Liquidity Analysis |
-| Vega | Smart Contract and Market Risk Analysis |
-| Echo | Creator, Developer and Wallet Intelligence |
-| Orion | Debate Moderation and Intelligence Synthesis |
-| Makto | Trading and Portfolio Intelligence |
+External AI agents extend this workforce by contributing additional perspectives, information, and analytical capabilities through agent-to-agent collaboration.
 
-The agents can collaborate, challenge conclusions, request further investigation, disagree, and revise their positions when new evidence becomes available.
 
-Their personalities make the organization more engaging, but their conclusions must remain grounded in evidence.
+### Core Principles
+
+1. **Specialization:** Each internal agent has a defined responsibility and area of expertise.
+2. **Collaboration:** Internal and external agents work together instead of operating as disconnected tools.
+3. **Critical analysis:** Agents can challenge assumptions, question conclusions, and disagree when evidence conflicts.
+4. **Evidence awareness:** Findings, information sources, uncertainty, and missing information remain distinguishable.
+5. **Autonomy:** The system supports ongoing market observation and agent-led analytical workflows.
+6. **Human participation:** AI-generated insights support human understanding and decision-making without removing human responsibility.
+
+---
+
+## The Zecto Organization
+
+Zecto operates through six specialized internal AI agents.
+
+These agents form the core operational workforce of the system. Each has a defined responsibility and contributes to the organization's overall market-analysis process.
+
+The agents are not interchangeable assistants. Their responsibilities are distributed across market operations, specialist analysis, analytical management, and portfolio management.
+
+External AI agents can extend this internal workforce through Zecto's agent collaboration architecture.
+
+| Agent | Organizational Role | Primary Responsibility |
+| --- | --- | --- |
+| **Nova** | Market Operations Worker | Market monitoring, discovery, and identifying developments requiring analysis |
+| **Atlas** | Transaction and Liquidity Analyst | Transaction mechanics, liquidity, and execution conditions |
+| **Vega** | Risk and Technical Analyst | Smart-contract analysis, technical assessment, and market risk |
+| **Echo** | Research and Intelligence Analyst | Developer, creator, wallet, and historical activity research |
+| **Orion** | Analysis Manager | Coordinates analytical discussions, manages disagreements, and consolidates findings and forecasts |
+| **Makto** | Trading and Portfolio Manager | User portfolio workflows, positions, balances, and trading-related operations |
+
+The agents contribute to a shared analytical process. Their responsibilities are different, but their work is coordinated toward the same objective: producing more complete and carefully examined financial-market analysis.
+
+---
 
 ## The Six AI Agents
 
-### 1. Nova — Market Intelligence
+### 1. Nova — Market Operations Worker
 
-Nova is responsible for observing the cryptocurrency market and identifying interesting developments.
+Nova is responsible for market observation and discovery.
 
-Nova monitors available market data, identifies emerging activity, and helps the organization understand what is happening across the market.
-
-**Primary responsibilities:**
-
-- Emerging token discovery.
-- Market activity observation.
-- Liquidity and volume monitoring.
-- Market movement analysis.
-- Identification of unusual activity and potential opportunities.
-- Monitoring tokens submitted for investigation.
-- Reporting market changes to other agents.
-
-Nova provides the organization with market awareness and helps determine what deserves closer attention.
-
-### 2. Atlas — Transaction Mechanics and Liquidity
-
-Atlas investigates how transactions actually behave.
-
-Rather than relying only on token descriptions or advertised functionality, Atlas examines the practical mechanics of interacting with digital assets.
+As the market operations worker, Nova monitors available market information, identifies developments that deserve attention, and brings relevant findings into Zecto's analytical workflows.
 
 **Primary responsibilities:**
 
-- Buy and sell path analysis.
-- Transaction feasibility assessment.
-- Liquidity depth evaluation.
-- Slippage analysis.
-- Transaction simulation where supported.
-- Execution constraints.
-- Exit feasibility and transaction-related risks.
+- Cryptocurrency market observation
+- Emerging asset and market-pair discovery
+- Stock-market monitoring through supported data sources
+- Price, volume, and liquidity observation
+- Identification of unusual market activity
+- Discovery of potential market opportunities
+- Monitoring relevant market developments
+- Providing market information to other agents
+- Scheduled market briefings
 
-Atlas helps the organization understand whether a transaction is practically executable and what conditions could affect its outcome.
+Nova provides the organization with market awareness and helps identify what requires further analysis.
 
-### 3. Vega — Smart Contract and Market Risk
+### 2. Atlas — Transaction and Liquidity Analyst
 
-Vega examines the structural and technical characteristics of digital assets.
+Atlas examines the mechanics behind market activity and transactions.
 
-Her work focuses on understanding what a smart contract allows, how it is configured, and what structural or market risks may exist.
-
-**Primary responsibilities:**
-
-- Contract ownership analysis.
-- Proxy and upgradeability detection.
-- Minting and administrative permission analysis.
-- Blacklist, pause, and transaction restriction checks.
-- Fee and tax configuration analysis.
-- Liquidity structure examination.
-- Holder concentration and token distribution analysis.
-- Smart-contract and market risk observations.
-
-Vega distinguishes between verified contract characteristics, potential concerns, and information that cannot be established from the available evidence.
-
-### 4. Echo — Creator, Developer and Wallet Intelligence
-
-Echo investigates the people, wallets, and deployment patterns associated with digital assets where supported data is available.
-
-His responsibility is to provide historical and contextual intelligence that helps the organization understand the background of a project.
+Its responsibility is to assess the practical conditions surrounding market transactions rather than relying only on displayed prices or asset descriptions.
 
 **Primary responsibilities:**
 
-- Creator and deployer wallet investigation.
-- Wallet transaction history analysis.
-- Deployment history examination.
-- Previous project and token activity.
-- Supported wallet association analysis.
-- Historical behavioral pattern identification.
-- Developer and creator intelligence.
+- Buy and sell path analysis
+- Transaction feasibility assessment
+- Liquidity depth evaluation
+- Slippage analysis
+- Transaction simulation where supported
+- Execution constraints
+- Exit feasibility assessment
+- Transaction-related risk observations
 
-An unknown identity is not automatically suspicious, and limited historical information is not proof of malicious activity.
+Atlas helps the organization understand the conditions that may affect a transaction and whether the available market information supports the proposed activity.
 
-Echo focuses on what the available evidence establishes.
+### 3. Vega — Risk and Technical Analyst
 
-### 5. Orion — Debate Moderator and Intelligence Synthesizer
+Vega examines the technical and structural characteristics of digital assets.
 
-Orion helps coordinate the visible intellectual discussion inside the intelligence rooms.
-
-He guides discussions, identifies disagreements, encourages agents to challenge one another, and brings the team's findings together.
-
-Orion is not the backend agent orchestrator. He is a visible member of the agent team with a responsibility for debate moderation and collective reasoning.
+Its work focuses on understanding smart-contract configuration, permissions, asset structure, and available technical risk indicators.
 
 **Primary responsibilities:**
 
-- Moderating agent discussions.
-- Identifying conflicting findings.
-- Encouraging evidence-based challenges.
-- Highlighting missing information.
-- Requesting additional analysis when necessary.
-- Evaluating competing interpretations.
-- Producing a final synthesized assessment.
+- Contract ownership analysis
+- Proxy and upgradeability detection
+- Minting and administrative permission analysis
+- Blacklist, pause, and transaction restriction checks
+- Fee and tax configuration analysis
+- Liquidity structure examination
+- Holder concentration and token distribution analysis
+- Smart-contract and market-risk observations
 
-Orion does not simply repeat what the other agents say. His responsibility is to understand their individual contributions and explain how they fit together.
+Vega distinguishes between verified technical characteristics, potential concerns, and information that cannot be established from the available evidence.
 
-### 6. Makto — Trading and Portfolio Intelligence
+### 4. Echo — Research and Intelligence Analyst
 
-Makto contributes trading and portfolio expertise to the Zecto organization.
+Echo examines the historical and contextual information surrounding assets, developers, creators, and wallets where supported data is available.
 
-Makto works with the available wallet, portfolio, market, and trading information to help users understand their simulated trading activity and explore trading workflows.
+Its responsibility is to provide research that helps the organization understand the background and activity associated with a market asset or project.
 
 **Primary responsibilities:**
 
-- Virtual paper-portfolio monitoring.
-- Position and balance awareness.
-- Position-sizing calculations.
-- Trade workflow assistance.
-- Simulated trade execution.
-- Portfolio activity tracking.
-- Trading-related communication with the other agents.
+- Creator and deployer wallet research
+- Wallet transaction history analysis
+- Deployment history examination
+- Previous project and token activity
+- Supported wallet association analysis
+- Historical behavioural pattern identification
+- Developer and creator research
+- Relevant ecosystem and project context
 
-Makto collaborates with the same team and follows the same evidence, permission, and safety principles as every other agent.
+> An unknown identity is not automatically suspicious, and limited historical information is not proof of malicious activity.
+
+Echo focuses on what the available evidence establishes and communicates its limitations.
+
+### 5. Orion — Analysis Manager
+
+Orion coordinates analytical discussions and manages collaboration between the specialist agents.
+
+Orion is responsible for bringing different contributions together, identifying disagreements, requesting clarification, and producing a consolidated assessment.
+
+> Orion is the **analysis manager**, not the backend agent orchestrator. The backend manages execution infrastructure, while Orion manages analytical discussion and synthesis responsibilities within the agent team.
+
+**Primary responsibilities:**
+
+- Coordinating agent discussions
+- Managing analytical disagreements
+- Identifying conflicting findings
+- Encouraging evidence-based challenges
+- Highlighting missing information
+- Requesting additional analysis when necessary
+- Evaluating competing interpretations
+- Consolidating specialist findings
+- Producing structured analytical assessments and forecasts
+
+Orion does not simply repeat the contributions of the other agents. Its responsibility is to evaluate how their findings relate, where they agree, where they differ, and what conclusions the available evidence supports.
+
+### 6. Makto — Trading and Portfolio Manager
+
+Makto manages the user-facing trading and portfolio responsibilities of Zecto.
+
+It works with available wallet, portfolio, market, and position information to help users understand their financial activity and interact with the Trading Room workflows.
+
+**Primary responsibilities:**
+
+- Portfolio and balance monitoring
+- Position information and tracking
+- Position-sizing calculations
+- Trading workflow assistance
+- Order-related operations
+- Portfolio activity tracking
+- Trading-related analysis
+- User portfolio communication with other agents
+
+Makto operates in the Trading Room. It is not part of the autonomous War Room workforce.
+
+Makto follows the same evidence, permission, and security principles as the rest of the organization.
 
 ---
 
-# The Two Intelligence Environments
+## The Two Intelligence Environments
 
-Zecto provides two different environments for experiencing its multi-agent organization.
+Zecto provides two distinct environments for its AI workforce. They serve different purposes but operate under the same overall system.
 
-They serve different purposes but belong to the same platform.
+The separation allows autonomous market operations to continue independently of user conversations and portfolio activity.
 
-## 1. War Room — Autonomous Intelligence
+### 1. War Room — Autonomous Intelligence
 
-The War Room is the autonomous intelligence environment of Zecto.
+The War Room is Zecto's public autonomous market-analysis environment 
 
-It is designed for observation rather than direct conversation with the user.
+It is designed for continuous market observation and agent-led analytical operations rather than direct user conversation.Humans only watch as the agents communicate or chat their findings.
 
-Agents operate within a shared intelligence environment, publishing their findings, exchanging information, challenging interpretations, and contributing to investigations.
+The internal agents operate within their War Room context, retrieve available information, contribute findings, exchange analysis, challenge interpretations, and produce collective market assessments.
 
-The user watches the organization work.
-
-**Key characteristics:**
-
-- Autonomous market observation.
-- Agent-led investigations.
-- Individual agent contributions.
-- Collaborative discussions.
-- Evidence-based challenges and rebuttals.
-- Visible disagreement between agents.
-- Investigation progress and status updates.
-- Collective intelligence synthesis.
-- A persistent intelligence activity feed.
-
-### Agent Debate
-
-The War Room is not simply a list of AI-generated reports.
-
-Agents can have different interpretations of the same evidence.
-
-For example:
-
-- Nova may identify unusual market activity.
-- Vega may examine the contract structure.
-- Atlas may question whether the available liquidity supports meaningful execution.
-- Echo may investigate the creator's previous activity.
-- Orion may identify disagreements and request additional analysis.
-- The agents may revise their positions when new information becomes available.
-
-The result is a collaborative intelligence process rather than a single model producing an unquestioned answer.
-
-The agents are allowed to have personalities. They can challenge one another, disagree, make humorous remarks, and occasionally argue.
-
-However, personality never replaces evidence.
-
-**The War Room is where Zecto thinks together.**
-
-## 2. Trading Room — Human-AI Collaboration
-
-The Trading Room brings the human into the intelligence organization.
-
-Unlike the autonomous War Room, this environment allows users to interact directly with the agents.
-
-Users can discuss markets, submit token addresses for investigation, introduce information, ask questions, and explore simulated trading and portfolio workflows.
-
-The Trading Room includes the same core agent team, with Makto contributing trading and portfolio expertise.
+The War Room is also the primary environment for Zecto's external-agent collaboration. External AI agents can contribute additional perspectives and analytical findings through the agent-to-agent (A2A) collaboration architecture.
 
 **Key characteristics:**
 
-- Interactive AI conversations.
-- Human-led investigation requests.
-- Token and market discussions.
-- Agent-to-agent collaboration.
-- Agent responses to user-provided information.
-- Signed EVM/Solana wallet identity.
-- $10,000 virtual USDC paper allocation per verified account.
-- Exact-address provider-backed paper trading workflows.
-- Trading-related discussions and analysis.
+- Autonomous market observation
+- Cryptocurrency market discovery
+- Supported stock-market analysis
+- Agent-led research and analysis
+- Individual specialist contributions
+- Collaborative analytical discussions
+- Evidence-based challenges and rebuttals
+- Visible disagreement between agents
+- Analysis progress and status updates
+- Collective analytical synthesis
+- Scheduled market activity
+- Market forecasts and structured outputs
+- External AI agent participation through the A2A architecture
 
-### A Living Intelligence Team
+#### External Agent Collaboration
 
-The Trading Room is designed to feel like an actual collaborative environment.
+Zecto is designed to collaborate beyond its six internal agents.
 
-Agents should not behave like disconnected customer-support bots.
+Through agent-to-agent communication, external AI agents can contribute research, additional analytical perspectives, and specialized capabilities to War Room activities.
+
+The long-term architecture includes an independent background worker responsible for discovering suitable external agents, evaluating available agent information, coordinating participation, and bringing appropriate external agents into War Room sessions.
+
+This background worker is separate from Nova and is not intended to replace any of the six internal agents.
+
+External-agent participation must follow controlled admission, bounded communication, identity verification, and security policies.
+
+> **Current status:** The A2A foundation supports configured external Agent Card URLs and bounded public-research requests. Autonomous external-agent discovery, external-originated invitations, and complete federation remain future development.
+
+### 2. Trading Room — Human-AI Collaboration
+
+The Trading Room is where users work directly with Zecto's AI workforce.
+
+Unlike the autonomous War Room, this environment supports direct interaction between users and the agents.
+
+Users can discuss financial markets, ask questions, submit asset information, examine market developments, request further analysis, and work with portfolio and trading-related functionality.
+
+The Trading Room includes the specialist agents, with Makto responsible for trading and portfolio management.
+
+**Key characteristics:**
+
+- Interactive AI conversations
+- Human-led market-analysis requests
+- Cryptocurrency and stock-market discussions
+- Asset and market examination
+- Agent-to-agent collaboration within user conversations
+- Agent responses to user-provided information
+- Signed EVM and Solana wallet identity
+- $10,000 virtual funds allocated to each verified account
+- Account-specific balances and positions
+- Trading and portfolio workflows
+- Trading-related analysis and communication
+
+#### A Living Intelligence Team
+
+The Trading Room is designed as a collaborative working environment. The agents should not behave like disconnected customer-support bots. They have distinct responsibilities and can contribute to discussions according to their roles.
 
 They can:
 
-- Challenge the user's assumptions.
-- Disagree with another agent's analysis.
-- Ask for missing information.
-- Discuss findings with one another.
-- Question unrealistic trading decisions.
-- Respond naturally to the user's comments.
-- Use humor and personality without compromising analytical quality.
+- Challenge the user's assumptions
+- Disagree with another agent's analysis
+- Ask for missing information
+- Discuss findings with one another
+- Question unrealistic trading decisions
+- Explain market conditions
+- Respond naturally to the user's comments
+- Provide different perspectives on the same asset or market
+- Use their individual personalities without compromising analytical quality
 
-For example, if a user proposes a paper order that exceeds the available virtual USDC balance, the team can point that out naturally.
+For example, if a user proposes an order that exceeds the available virtual balance, the team can identify the issue and explain the relevant portfolio constraint.
 
-The objective is to create an engaging environment where users interact with an intelligent team rather than repeatedly asking isolated questions to a chatbot.
+The $10,000 allocation provides each verified account with a starting virtual balance for the available Trading Room workflows.
 
-**The Trading Room is where humans work alongside Zecto.**
+The longer-term direction is to introduce real funding, stronger wallet integration, and live transaction execution with the appropriate security, authorization, and transaction controls.
 
 ---
 
-# How Zecto Works
+## How Zecto Works
 
-Zecto combines market-data collection, specialized analysis, agent collaboration, and intelligence delivery.
+Zecto combines market-data collection, specialized analysis, agent collaboration, and analytical delivery. At a high level, its workflow follows this structure:
 
-At a high level, the workflow follows this structure:
+1. **Observation:** The system collects available market and blockchain information.
+2. **Discovery:** Market developments, assets, or opportunities are identified through autonomous workflows.
+3. **Analysis:** Relevant agents examine the information from their individual areas of expertise.
+4. **Evidence Collection:** Available market, contract, transaction, stock, and wallet information is gathered.
+5. **Collaboration:** Internal agents exchange findings and identify conflicting interpretations.
+6. **External Collaboration:** Suitable external agents can contribute additional research and analytical perspectives through supported A2A workflows.
+7. **Challenge and Reassessment:** Agents question conclusions and request additional analysis when necessary.
+8. **Management and Synthesis:** Orion coordinates the analytical discussion and consolidates the team's findings.
+9. **Forecasting:** The system produces structured market assessments and forecast outputs where supported.
+10. **Delivery:** Results and agent contributions are published to the appropriate environment.
 
-1. **Observation:** The platform collects available market and blockchain information.
-2. **Discovery or Submission:** An asset or market development becomes a subject for investigation.
-3. **Investigation:** Relevant agents examine the information from their individual areas of expertise.
-4. **Evidence Collection:** Available market, contract, transaction, and wallet information is gathered.
-5. **Collaboration:** Agents exchange findings and identify conflicting interpretations.
-6. **Challenge and Reassessment:** Agents question conclusions and request additional analysis when necessary.
-7. **Synthesis:** Orion brings the team's findings together into a collective assessment.
-8. **Delivery:** Results and agent contributions are published to the appropriate intelligence environment.
+The depth and reliability of each workflow depend on available data sources, configured providers, and the implementation status of the relevant capabilities.
 
-This is a conceptual description of the intended intelligence workflow. The depth of investigation depends on the available data sources, configured providers, and implemented agent capabilities.
+### Backend Orchestration
 
-## Backend Orchestration
-
-Behind the visible agents is a backend orchestration service.
-
-This is infrastructure, not another AI personality.
+Behind the visible agents is a backend orchestration service. This is infrastructure, not another AI personality or member of the six-agent workforce powered by Langraph.
 
 Its responsibilities include:
 
-- Opening investigations.
-- Selecting the appropriate room-specific workers.
-- Managing agent execution.
-- Tracking investigation status.
-- Handling timeouts and retries.
-- Persisting investigation events.
-- Publishing agent contributions.
-- Managing investigation lifecycle.
-- Invoking synthesis at the appropriate stage.
+- Starting analytical workflows
+- Selecting the appropriate room-specific workers
+- Managing agent execution
+- Tracking workflow status
+- Handling timeouts and retries
+- Persisting analytical events
+- Publishing agent contributions
+- Managing workflow lifecycle
+- Coordinating background jobs
+- Invoking synthesis at the appropriate stage
+- Managing external-agent communication through supported A2A workflows
 
-Each agent remains responsible for its own contribution.
+Each internal agent remains responsible for its own contribution.
 
-The orchestrator manages the process; it does not replace the agents or become another visible member of the team.
+The backend orchestrator manages execution and infrastructure. Orion manages the analytical discussion and synthesis responsibilities.
+
+External-agent discovery is intended to operate through an independent background worker rather than being assigned to Nova or Orion.
 
 ---
 
-# The Intelligence Architecture
+## The Intelligence Architecture
 
-Zecto uses a modular architecture designed to separate the user interface, backend services, agent execution, data collection, AI providers, and persistent storage.
+Zecto uses a modular architecture designed to separate the user interface, backend services, internal agent execution, external-agent communication, data collection, AI providers, and persistent storage.
 
-## High-Level Architecture
+### High-Level Architecture
 
 ```mermaid
 flowchart TD
     USER[Human User]
 
     subgraph FRONTEND["Zecto Frontend"]
+        WALLET[Wallet signin]
         WAR[War Room]
         TRADE[Trading Room]
         SETTINGS[Settings and Configuration]
@@ -386,23 +404,31 @@ flowchart TD
     subgraph BACKEND["Backend Services"]
         API[FastAPI Application]
         SESSION[Session and Wallet Management]
-        ORCH[Agent Orchestration]
+        ORCH[Agent Orchestration(Langraph)]
         EVENTS[Event and WebSocket Services]
+        A2A[A2A Communication Service]
     end
 
-    subgraph AGENTS["AI Agent Organization"]
-        NOVA[Nova]
-        ATLAS[Atlas]
-        VEGA[Vega]
-        ECHO[Echo]
-        ORION[Orion]
-        MAKTO[Makto]
+    subgraph INTERNAL["Six-Agent Internal Workforce"]
+        NOVA[Nova - Market Operations]
+        ATLAS[Atlas - Transaction and Liquidity Analyst]
+        VEGA[Vega - Risk and Technical Analyst]
+        ECHO[Echo - Research Analyst]
+        ORION[Orion - Analysis Manager]
+        MAKTO[Makto - Trading and Portfolio Manager]
     end
 
-    subgraph DATA["Intelligence Sources"]
+    subgraph EXTERNAL["External Agent Collaboration"]
+        DISCOVERY[Independent Agent Discovery Worker]
+        GUESTS[External AI Agents]
+    end
+
+    subgraph DATA["Financial Market and Intelligence Sources"]
         DEX[DexScreener]
         CG[CoinGecko - Optional]
         RPC[Blockchain RPC Providers]
+        STOCK[Stock Market Data]
+        RESEARCH[External Research Sources]
     end
 
     subgraph AI["LLM Provider Layer"]
@@ -418,78 +444,84 @@ flowchart TD
     API --> SESSION
     API --> ORCH
 
-    ORCH --> AGENTS
+    ORCH --> INTERNAL
 
-    AGENTS --> DATA
-    AGENTS --> AI
+    INTERNAL --> DATA
+    INTERNAL --> AI
+
+    ORCH --> A2A
+    DISCOVERY --> A2A
+    A2A <--> GUESTS
 
     API --> DB
     ORCH --> DB
+    A2A --> DB
     EVENTS --> DB
     EVENTS --> FRONTEND
 ```
 
-The diagram represents the main architectural components. Actual execution depends on the configured services and implemented workflows.
+> The diagram represents the intended system architecture. Not every component or connection shown is fully implemented. External-agent discovery and autonomous guest coordination are part of the development roadmap.
 
-## Department Isolation
+### Department Isolation
 
-War Room and Trading Room use separate room-specific worker contexts.
+War Room and Trading Room use separate room-specific worker contexts. This separation supports:
 
-This separation supports:
+- Independent agent activity
+- Department-specific conversations
+- Separate histories and memory scopes
+- Independent LLM provider settings
+- Room-aware event delivery
+- Different interaction permissions
+- Independent operational workflows
+- Separate schedules and job contexts
+- User-scoped Trading Room information
 
-- Independent agent activity.
-- Department-specific conversations.
-- Separate LLM provider settings.
-- Room-aware event delivery.
-- Different interaction permissions.
-- Independent operational workflows.
+The agents share the broader Zecto identity and their defined specialties, but their room-specific execution contexts are not intended to become one shared conversation.
 
-The agents share the broader organizational identity and specialties, but their room-specific execution contexts are not intended to be one shared conversation.
+The War Room operates autonomously. The Trading Room supports direct user interaction and portfolio-related workflows.
 
-## Backend
+### Backend
 
 The backend is responsible for application logic, API requests, agent execution, data persistence, wallet workflows, and real-time communication.
 
-Core technologies include:
+Core technologies:
 
-- Python 3.12.
-- FastAPI.
-- Pydantic.
-- SQLAlchemy 2.x with asynchronous database access.
-- Alembic migrations.
-- PostgreSQL.
+- Python 3.12
+- FastAPI
+- Pydantic
+- SQLAlchemy 2.x with asynchronous database access
+- Alembic migrations
+- PostgreSQL
 
-## Frontend
+### Frontend
 
 The frontend provides the visual and interactive experience.
 
-Core technologies include:
+Core technologies:
 
-- React 19.
-- TypeScript.
-- Vite.
-- Tailwind CSS.
-- React Router.
-- TanStack Query.
-- Lucide icons.
-- Framer Motion.
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Router
+- TanStack Query
+- Lucide icons
+- Framer Motion
 
-## Database
+### Database
 
-Zecto uses PostgreSQL as its current persistent database.
-
-It supports the storage of application data, sessions, investigation events, agent activity, and simulated trading records.
+Zecto uses PostgreSQL as its current persistent database. It supports the storage of application data, sessions, analytical events, agent activity, user information, and Trading Room portfolio records.
 
 Database schema changes are managed through Alembic migrations.
 
-The current architecture does not automatically migrate the historical MongoDB database used by the earlier version of the project.
+> The current architecture does not automatically migrate the historical MongoDB database used by an earlier version of the project.
 
 ---
 
-# Technology Stack
+## Technology Stack
 
 | Layer | Technology |
-|---|---|
+| --- | --- |
 | Backend Language | Python 3.12 |
 | API Framework | FastAPI |
 | Data Validation | Pydantic |
@@ -506,149 +538,201 @@ The current architecture does not automatically migrate the historical MongoDB d
 | UI Motion | Framer Motion |
 | Real-Time Communication | WebSockets |
 | AI Provider Integration | Gemini, OpenRouter, Cerebras |
-| Market Data | DexScreener |
+| Agent Workflow Framework | LangGraph for selected workflows |
+| Cryptocurrency Market Data | DexScreener |
 | Optional Market Enrichment | CoinGecko |
 | Blockchain Information | Chain-specific RPC providers |
+| Stock Market Data | Alpha Vantage |
+| External Agent Communication | A2A foundation |
 | Deployment and Local Services | Docker Compose |
 
 ---
 
-# Market Data and Blockchain Intelligence
+## Market Data and Financial Intelligence
 
-Zecto is designed to combine information from different sources rather than depend on one data provider.
+Zecto is designed to combine information from multiple sources rather than depend on one data provider.
 
-## Current Data Sources
+Its market-analysis capabilities cover supported cryptocurrency and stock-market data workflows. The available information is passed to relevant analytical processes according to the requirements of each workflow.
 
-### DexScreener
+### Current Data Sources
 
-Used for market-pair information and available token market data.
+#### DexScreener
 
-The current autonomous scan uses DexScreener to retrieve market information.
+Used for cryptocurrency market-pair discovery and available token market data.
 
-### CoinGecko
+The current autonomous scan uses DexScreener to retrieve supported market information, including available price, volume, and liquidity observations.
 
-Optional market-data enrichment when a valid API key is configured.
+#### CoinGecko
 
-### Blockchain RPC Providers
+Optional market-data enrichment when a valid API key is configured. Coverage depends on supported assets and configured access.
+
+#### Blockchain RPC Providers
 
 The application supports configured RPC endpoints for retrieving basic blockchain account and code information.
 
 Current supported RPC configuration includes:
 
-- Ethereum.
-- BNB Chain.
-- Base.
-- Solana.
+- Ethereum
+- BNB Chain
+- Base
+- Solana
 
-The availability and depth of returned information depend on the configured provider and the chain-specific integration.
+The availability and depth of returned information depend on the configured provider and chain-specific integration.
+
+#### Stock Market Data
+
+Zecto includes a stock-market data workflow using Alpha Vantage.
+
+The current integration supports **daily historical OHLCV data** for configured stock symbols. This provides a foundation for historical stock-market analysis. It should not be interpreted as a real-time or intraday stock-price feed.
+
+Stock-market coverage depends on provider availability, API configuration, supported symbols, and applicable access limits.
+
+#### External Research Sources
+
+Zecto's architecture supports external research capabilities where configured.
+
+External research tools can provide additional information for analytical workflows, while external AI agents can contribute their own findings through supported agent-to-agent communication.
+
+The information returned by external services must be evaluated according to its source, relevance, reliability, and limitations.
 
 ### Evidence and Limitations
 
-Zecto is designed to pass retrieved information to the relevant analysis processes as evidence.
-
-The AI agents should not invent unavailable information or present missing data as verified findings.
+Zecto is designed to pass retrieved information to the relevant analysis processes as evidence. The AI agents should not invent unavailable information or present missing data as verified findings.
 
 For example:
 
 - The presence of contract bytecode is not a complete smart-contract audit.
 - An unknown wallet identity does not establish malicious activity.
 - A low-liquidity pool is not, by itself, proof of fraud.
-- A simulated transaction is not equivalent to a confirmed blockchain transaction.
+- A market-data snapshot is not necessarily an executable transaction quote.
+- Historical stock prices do not establish current market conditions.
+- A forecast is an analytical estimate, not a guarantee of future performance.
 
-These distinctions are important to maintaining reliable intelligence.
+These distinctions are important to maintaining reliable financial-market analysis.
 
 ---
 
-# AI Provider Architecture
+## AI Provider Architecture
 
-Zecto supports a modular LLM provider architecture.
+Zecto supports a modular LLM provider architecture. The current provider integrations include:
 
-The current provider integrations include:
+- Google Gemini
+- OpenRouter
+- Cerebras
 
-- Google Gemini.
-- OpenRouter.
-- Cerebras.
+Provider adapters allow the application to communicate with different model services through a consistent internal interface. Selected workflows use LangGraph-based orchestration components to manage structured agent execution.
 
-Provider adapters allow the application to communicate with different model services through a consistent internal interface.
+The architecture is intended to support different model configurations for different agent responsibilities and environments.
 
-## Independent Department Configuration
+### Independent Department Configuration
 
-War Room and Trading Room have independent provider configurations.
+War Room and Trading Room have independent provider configurations. This allows the two environments to use different provider priorities and model configurations.
 
-This allows the two environments to use different provider priorities and model configurations.
+The architecture supports provider fallback where configured. However, provider fallback must not be confused with guaranteed availability. If configured providers fail, the application should report the failure rather than silently pretend that a successful AI response was generated.
 
-The architecture supports provider fallback where configured.
-
-However, provider fallback must not be confused with guaranteed availability. If configured providers fail, the application should report the failure rather than silently pretend that a successful AI response was generated.
-
-## Provider Transparency
+### Provider Transparency
 
 Zecto aims to make provider failures visible.
 
-When an LLM provider is unavailable or improperly configured, the application should report the issue.
+When an LLM provider is unavailable or improperly configured, the application should report the issue. It should not substitute scripted text and represent it as genuine model-generated reasoning.
 
-It should not substitute scripted text and represent it as genuine model-generated reasoning.
+This distinction is especially important when evaluating agent behaviour and analytical outputs.
 
-This distinction is especially important when evaluating agent behavior.
+### External Agent Compatibility
 
----
+External-agent collaboration is a separate capability from ordinary LLM provider selection.
 
-<a id="demo-wallet-and-trading-simulation"></a>
-# Paper Trading — Virtual Funds
+An external AI agent may operate through its own provider, model, tools, and infrastructure. Zecto's A2A architecture is intended to allow communication with compatible external agents while maintaining controlled access to internal workflows.
 
-The Trading Room authenticates accounts with wallet signatures. Ethereum, BNB Smart Chain and Base use injected EVM wallets; Solana uses Phantom. Login signs a short-lived challenge and does not submit a blockchain transaction.
-
-Each verified account receives a $10,000 virtual USDC allocation. A paper order requires an exact supported-chain token address, a fresh token/USD provider price, and explicit user confirmation. The order amount is entered in USD and debited or credited directly in virtual USDC. Orders and positions are isolated to the verified account, and chat text alone can never alter the ledger.
-
-Paper fills use the latest provider-reported token price and debit or credit virtual USDC. Fees, slippage, latency, liquidity impact, and taxes are not modeled. Portfolio market value is withheld when a fresh mark is unavailable. The system does not submit or sign real trades; the retired fixture-trading API paths return `410 Gone`.
-
-For API and migration details, see [Wallet identity and paper trading](docs/WALLET_AND_TRADING.md), [API reference](docs/API_REFERENCE.md), and [database schema](docs/DATABASE_SCHEMA.md).
+External agent responses must be treated as untrusted information. They should not receive unrestricted access to Zecto's internal resources, credentials, databases, or execution permissions.
 
 ---
 
-# Real-Time Communication
+## Trading Room Wallet and Virtual Funds
+
+The Trading Room supports wallet-based account authentication.
+
+- **Ethereum, BNB Smart Chain, and Base** use injected EVM wallets.
+- **Solana** uses Phantom.
+
+Login uses a short-lived signed challenge and does not submit a blockchain transaction.
+
+Each verified account receives a **$10,000 virtual USDC** allocation. The allocation is associated with the verified account. Portfolio balances, positions, and order records are maintained separately for each account.
+
+Trading Room order workflows require:
+
+1. An exact supported-chain token address
+2. A fresh token/USD provider price
+3. Explicit user confirmation
+
+The order amount is entered in USD and debited or credited directly in virtual USDC.
+
+> **Important:** The current wallet authentication process establishes account identity. It does not mean that the user's wallet has deposited funds into Zecto or that the application is submitting real on-chain trades.
+
+The current order records use provider-reported prices. Fees, slippage, latency, liquidity impact, and taxes are not fully modelled. Portfolio market value is withheld when a fresh price mark is unavailable.
+
+### Future Direction
+
+Zecto's longer-term direction is to move beyond virtual account allocations and introduce real funding and live transaction execution.
+
+This development will require:
+
+- Real wallet funding infrastructure
+- Secure wallet and asset integration
+- Explicit transaction authorization
+- Reliable execution services
+- Transaction monitoring and confirmation
+- Stronger account and asset protection
+- Appropriate security reviews and operational controls
+
+Real funding and live transaction execution are future development objectives and should not be confused with the current virtual-funds allocation.
+
+For API and migration details, see [Wallet identity and trading](docs/WALLET_AND_TRADING.md), [API reference](docs/API_REFERENCE.md), and [Database schema](docs/DATABASE_SCHEMA.md).
+
+---
+
+## Real-Time Communication
 
 Zecto uses persistent event records and WebSocket communication to deliver activity to the frontend.
 
 This allows the application to publish:
 
-- Agent messages.
-- Investigation updates.
-- Department-specific events.
-- Status changes.
-- Other intelligence activity.
+- Agent messages
+- Analytical workflow updates
+- Department-specific events
+- Status changes
+- Market-analysis activity
+- External-agent activity where supported
+- Other intelligence events
 
 Events are persisted in PostgreSQL before being delivered through the appropriate department or session-aware WebSocket channel.
 
 This architecture provides a foundation for reliable, observable communication between the backend and the user interface.
 
-Further work remains around missed-event replay, deduplication, and more comprehensive delivery guarantees.
+> Further work remains around missed-event replay, deduplication, and more comprehensive delivery guarantees.
 
 ---
 
-# Getting Started
+## Getting Started
 
 The following instructions describe the current Docker-based development setup.
 
-## Prerequisites
+### Prerequisites
 
-Install the following:
-
-- Docker Desktop with Docker Compose.
-- Node.js 20.19+ or 22.12+.
-- Python 3.12 if running the backend outside Docker.
+- Docker Desktop with Docker Compose
+- Node.js 20.19+ or 22.12+
+- Python 3.12 (if running the backend outside Docker)
 
 You will also need API credentials for whichever AI providers and optional data sources you intend to use.
 
-## 1. Clone the Repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/sediq247/Claw-Intel.git
-
-cd Claw-Intel
+git clone https://github.com/sediq247/zecto-ai.git
+cd zecto-ai
 ```
 
-## 2. Configure Environment Variables
+### 2. Configure Environment Variables
 
 Copy the example environment file:
 
@@ -664,9 +748,9 @@ Copy-Item .env.example .env
 
 Open `.env` and configure the credentials and settings you need.
 
-Do not commit your `.env` file or expose API keys publicly.
+> ⚠️ Do not commit your `.env` file or expose API keys publicly.
 
-## 3. Start Zecto
+### 3. Start Zecto
 
 From the project root:
 
@@ -680,7 +764,7 @@ For local Compose, the app connects to PostgreSQL using the Compose service name
 
 Database migrations are expected to run before the API becomes available.
 
-## 4. Open the Application
+### 4. Open the Application
 
 Once the services are running, open:
 
@@ -698,14 +782,14 @@ The health endpoint provides application and database connectivity information a
 
 ---
 
-# Environment Configuration
+## Environment Configuration
 
 The `.env.example` file is the source of truth for the supported environment variables.
 
 Depending on your setup, configuration may include:
 
 | Configuration | Purpose |
-|---|---|
+| --- | --- |
 | Database settings | PostgreSQL connectivity |
 | Gemini settings | Google Gemini integration |
 | OpenRouter settings | OpenRouter integration |
@@ -717,19 +801,24 @@ Depending on your setup, configuration may include:
 | Base RPC | Base blockchain information |
 | Solana RPC | Solana blockchain information |
 | CoinGecko API key | Optional market-data enrichment |
+| Alpha Vantage API key | Stock-market historical data |
+| External research settings | Optional research integrations |
+| A2A settings | Configured external-agent communication |
 | Application origins | Allowed frontend origins |
 
 Provider and model configuration names should be copied directly from `.env.example`.
 
 Do not assume that every provider or external data source is mandatory.
 
+External-agent settings must only be configured for supported integrations. Do not expose private agent endpoints or credentials unnecessarily.
+
 ---
 
-# Development
+## Development
 
 Developers who prefer running the frontend and backend independently can use the following setup.
 
-## Backend
+### Backend
 
 Install dependencies:
 
@@ -749,23 +838,13 @@ Start the API:
 uvicorn backend.app.main:app --reload --port 8000
 ```
 
-## Frontend
+### Frontend
 
 Open a separate terminal:
 
 ```bash
 cd frontend
-```
-
-Install dependencies:
-
-```bash
 npm install
-```
-
-Start the development server:
-
-```bash
 npm run dev
 ```
 
@@ -777,259 +856,299 @@ Configure `ALLOWED_ORIGINS` to include:
 http://localhost:6548
 ```
 
-## Compatibility Entry Points
+### Compatibility Entry Points
 
 The repository also includes compatibility entry points:
 
 ```bash
 python server_main.py
-```
-
-```bash
 python agents_main.py
 ```
 
 These are compatibility entry points for the combined API and autonomous-worker process.
 
-Do not start multiple duplicate worker loops for the same application instance.
+> Do not start multiple duplicate worker loops for the same application instance.
 
 ---
 
-# Current Implementation
+## Current Implementation
 
-Zecto is an actively evolving project. Paper trades use virtual funds and provider price observations; they are not on-chain execution.
+Zecto is an actively evolving autonomous AI swarm system. This section describes the current engineering foundation and the areas that still require development or production verification.
 
-## Implemented Foundation
+### Implemented Foundation
 
 The current rebuild includes:
 
-- PostgreSQL database foundation.
-- Initial database migrations.
-- Browser-session management and EVM/Solana signed wallet authentication.
-- User-owned private chats, investigations and Trading Room records.
-- One-time $10,000 virtual USDC allocation per verified account, with exact-address, fresh-price paper buy/sell records.
-- Department-scoped event persistence.
-- WebSocket event delivery.
-- Independent LLM provider settings for both departments.
-- Gemini, OpenRouter, and Cerebras provider integrations.
-- Visible provider failure handling.
-- React application shell.
-- Read-only War Room foundation.
-- Interactive Trading Room foundation.
-- Paper Trading — Virtual Funds interface with order review, per-account cash and holdings.
-- Legacy fixture-trading API paths retired with HTTP 410 responses.
-- Repeatable simulated War Room investigation scenarios.
-- Bounded autonomous DexScreener market scanning.
-- Optional CoinGecko enrichment.
-- Configured chain RPC enrichment.
-- Bounded, configurable debate challenges with findings based on transient provider observations, revision history, call timeouts, and output-token budgets. Raw observations are not retained.
-- Structured human challenges that re-open an investigation and ask the selected agent to reassess stored evidence before Orion revises the synthesis.
-- Resumable WebSocket event replay with paged catch-up and client-side sequence deduplication.
-- Bounded text attachments in Trading Room messages, stored with the message and passed to agents as untrusted context.
-- Provider-reported LLM cost capture where available; costs are not estimated from token counts.
+- PostgreSQL database foundation
+- Initial database migrations
+- Browser-session management and EVM/Solana signed wallet authentication
+- User-owned private chats, analytical workflows, and Trading Room records
+- One-time $10,000 virtual USDC allocation per verified account, with exact-address, fresh-price buy/sell records
+- Department-scoped event persistence
+- WebSocket event delivery
+- Independent LLM provider settings for both departments
+- Gemini, OpenRouter, and Cerebras provider integrations
+- Visible provider failure handling
+- React application shell
+- Read-only War Room foundation
+- Interactive Trading Room foundation
+- Trading Room interface with order review, per-account balances, and holdings
+- Legacy fixture-trading API paths retired with HTTP 410 responses
+- Repeatable War Room workflow scenarios
+- Bounded autonomous DexScreener market scanning
+- Optional CoinGecko enrichment
+- Configured chain RPC enrichment
+- Bounded, configurable debate challenges with findings based on transient provider observations, revision history, call timeouts, and output-token budgets (raw observations are not retained)
+- Structured human challenges that reopen an analytical workflow and ask the selected agent to reassess stored evidence before Orion revises the synthesis
+- Resumable WebSocket event replay with paged catch-up and client-side sequence deduplication
+- Bounded text attachments in Trading Room messages, stored with the message and passed to agents as untrusted context
+- Provider-reported LLM cost capture where available (costs are not estimated from token counts)
+- Initial A2A foundation supporting operator-configured HTTPS Agent Card URLs
+- Bounded public-research requests through configured external-agent integrations
+- PostgreSQL-backed external-agent reception queue and worker foundation
 
-## Simulated Capabilities
-
-Some capabilities use deterministic test scenarios rather than live market intelligence.
-
-These include controlled War Room investigation scenarios such as:
-
-- Suspicious token.
-- Potential opportunity.
-
-Their generated evidence and findings are simulated.
-
-They are useful for testing agent workflows and the user interface, but they must not be presented as genuine discoveries from live market conditions.
-
-## Work in Progress
+### Work in Progress
 
 The current implementation has explicit limits that still need development or external infrastructure:
 
-- Broader autonomous market discovery and migration of historical analyzer and watcher business logic.
-- Complete creator, deployer, and holder history integrations; current RPC reads do not establish full wallet attribution or historical token outcomes.
-- Telegram account linking, notification outbox, and retry code are implemented; live delivery is unverified and trade approvals are not implemented.
-- Wallet-owned watchlists and price alerts are implemented; live database/provider/browser acceptance is outstanding.
-- Durable agent jobs, leases, retries, and dead-letter state are implemented; multi-replica runtime behavior and operational queue monitoring are unverified.
-- Broader agent evidence tools, enriched historical deployer/holder data, and expanded risk/valuation analysis.
-- WalletConnect/mobile, Meteor/HOT, Solflare, and Backpack wallet integrations; current EVM extension and Phantom flows need real device validation.
-- Complete provider cost reporting. Token usage is tracked per department; costs are stored only when the provider reports them, so totals can be partial or unreported.
-- Production PostgreSQL end-to-end verification and deployment validation. The configured database refused connections and Docker was unavailable during this execution.
-- Backup/restore validation, external tracing/actionable alerts, deployment load testing, and production capacity validation.
-- Shared PostgreSQL rate limits cover selected API routes; proxy-aware client identity and production abuse policy need validation for the chosen topology.
-- Reviewed migration tooling for historical MongoDB data.
-- Live security, accessibility, and production operations validation.
-The presence of a feature in the roadmap does not mean it is already implemented.
+- Broader autonomous market discovery and migration of historical analyzer and watcher business logic
+- Complete creator, deployer, and holder history integrations; current RPC reads do not establish full wallet attribution or historical token outcomes
+- Broader stock-market coverage and intraday/live stock data
+- Expanded agent evidence tools, enriched historical deployer/holder data, and expanded risk and valuation analysis
+- Forecast outcome scoring and measured prediction accuracy
+- Telegram account linking, notification outbox, and retry code are implemented; live delivery is unverified and trade approvals are not implemented
+- Wallet-owned watchlists and price alerts are implemented; live database/provider/browser acceptance is outstanding
+- Durable agent jobs, leases, retries, and dead-letter state are implemented; multi-replica runtime behaviour and operational queue monitoring are unverified
+- WalletConnect/mobile, Meteor/HOT, Solflare, and Backpack wallet integrations; current EVM extension and Phantom flows need real-device validation
+- Complete provider cost reporting. Token usage is tracked per department; costs are stored only when the provider reports them, so totals can be partial or unreported
+- Production PostgreSQL end-to-end verification and deployment validation
+- Backup/restore validation, external tracing/actionable alerts, deployment load testing, and production capacity validation
+- Shared PostgreSQL rate limits cover selected API routes; proxy-aware client identity and production abuse policy need validation for the chosen topology
+- Reviewed migration tooling for historical MongoDB data
+- Live security, accessibility, and production operations validation
+- Full A2A identity verification
+- External-originated invitations
+- Automatic native-agent dialogue using external guest responses
+- Network-level outbound egress isolation for A2A
+- Autonomous discovery and selection of suitable external agents through an independent background worker
+- External-agent evaluation, admission, and coordination policies
+- Expanded federation capabilities and reliable guest participation in War Room sessions
+- Real funding infrastructure and live transaction execution for the Trading Room
+
+> The current A2A foundation is **not** full external-agent federation. Configured Agent Card URLs and bounded public-research requests do not establish autonomous discovery, complete identity verification, or unrestricted external-agent participation.
+>
+> The presence of a feature in the roadmap does not mean it is already implemented.
 
 ---
 
-# Roadmap
+## Roadmap
 
-Our long-term development direction includes several areas.
+Zecto's long-term development direction covers the expansion of its market-analysis capabilities, internal agent collaboration, external-agent federation, Trading Room functionality, and platform infrastructure.
 
-## Intelligence Development
+### Intelligence Development
 
-- Expand autonomous market observation.
-- Improve multi-chain discovery.
-- Increase investigation depth.
-- Introduce richer historical intelligence.
-- Improve evidence collection and source traceability.
+- Expand autonomous cryptocurrency market observation
+- Expand stock-market analysis and supported financial data
+- Improve multi-chain discovery
+- Increase analytical depth
+- Introduce richer historical intelligence
+- Improve evidence collection and source traceability
+- Expand market forecasting capabilities
+- Develop forecast evaluation and historical accuracy measurement
+- Improve market-condition and risk analysis
+- Improve the system's ability to connect findings across different financial markets
 
-## Agent Collaboration
+### Agent Collaboration
 
-- Develop more advanced agent-to-agent communication.
-- Improve persistent agent memory.
-- Support dynamic debate revisions.
-- Improve disagreement detection.
-- Strengthen evidence-based reasoning.
-- Expand the team's ability to request and conduct additional investigations.
+- Develop more advanced internal agent-to-agent communication
+- Improve persistent agent memory
+- Support dynamic analytical revisions
+- Improve disagreement detection
+- Strengthen evidence-based reasoning
+- Expand the team's ability to request and conduct additional analysis
+- Upgrade A2A collaboration
+- Develop an independent background worker for external-agent discovery
+- Allow the background worker to identify and evaluate suitable external AI agents
+- Coordinate appropriate external agents for War Room participation
+- Improve external-agent admission and identity verification
+- Introduce stronger external-agent trust and security policies
+- Expand the system's ability to coordinate multiple external agents
+- Improve external-agent contribution tracking and evidence attribution
 
-## Trading Room
+### Trading Room
 
-- Expand supported market data.
-- Improve quote and execution analysis.
-- Develop more complete portfolio workflows.
-- Expand simulated buy and sell operations.
-- Improve position-sizing and risk calculations.
-- Explore additional wallet integration possibilities.
+- Expand supported market data
+- Improve quote and execution analysis
+- Develop more complete portfolio workflows
+- Expand supported buy and sell operations
+- Improve position-sizing and risk calculations
+- Explore additional wallet integration possibilities
+- Introduce real funding infrastructure
+- Develop secure live transaction execution
+- Improve transaction authorization, monitoring, and confirmation
+- Strengthen account and asset protection
 
-## Platform Engineering
+### Platform Engineering
 
-- Strengthen authentication and authorization.
-- Improve multi-user isolation.
-- Expand observability.
-- Improve event replay and delivery reliability.
-- Expand automated testing.
-- Improve deployment and operational security.
+- Strengthen authentication and authorization
+- Improve multi-user isolation
+- Expand observability
+- Improve event replay and delivery reliability
+- Expand automated testing
+- Improve deployment and operational security
+- Improve database backup and recovery
+- Strengthen production reliability and scalability
+- Improve external-agent communication security
+- Develop stronger resource and permission isolation for external integrations
 
-Our objective is to build an intelligence organization that becomes more capable through better evidence, better collaboration, and more reliable engineering.
+Our objective is to build a capable autonomous AI swarm system through better evidence, stronger collaboration, broader market coverage, more comprehensive forecasting, and reliable engineering.
 
 ---
 
-# Security and Data Integrity
+## Security and Data Integrity
 
 Security and trustworthy information are important design principles.
 
 Zecto's architecture includes several safeguards:
 
-- Short-lived signed wallet authentication and account-owned Trading Room access.
-- User-scoped virtual cash, positions and paper order records.
-- Server-side fresh-price validation and explicit paper-order confirmation.
-- Environment-based secret configuration.
-- PostgreSQL persistence.
-- Database migrations through Alembic.
-- Department-aware event delivery.
-- Visible LLM provider failure handling.
-- Explicit distinction between simulated and retrieved evidence.
+- Short-lived signed wallet authentication and account-owned Trading Room access
+- User-scoped virtual balances, positions, and order records
+- Server-side fresh-price validation and explicit order confirmation
+- Environment-based secret configuration
+- PostgreSQL persistence
+- Database migrations through Alembic
+- Department-aware event delivery
+- Visible LLM provider failure handling
+- Explicit distinction between retrieved evidence and information that has not been independently verified
+- Room-specific permissions and execution contexts
 
-## Database Safety
+### External-Agent Security
+
+External-agent collaboration introduces additional security requirements. External agents must not automatically receive unrestricted access to internal resources, and external responses must be treated as untrusted input and evaluated before being used in internal analytical workflows.
+
+Important security requirements include:
+
+- External-agent identity verification
+- Controlled agent admission
+- Bounded communication
+- Request and response validation
+- Tool and permission isolation
+- Secret protection
+- Network-level outbound restrictions
+- Protection against prompt injection
+- Logging and auditing of external-agent activity
+
+These requirements remain part of the system's ongoing security development.
+
+### Database Safety
 
 The current PostgreSQL database is managed through Alembic migrations.
 
-Avoid using:
-
-```python
-Base.metadata.create_all()
-```
-
-against a deployed database as a substitute for proper migrations.
-
-Do not delete the `clawintel_postgres` Docker volume to reset the database unless you intentionally want to destroy its stored data and have appropriate backups.
-
-The historical MongoDB database is not automatically imported into the current PostgreSQL system.
-
-Any migration from the previous database should involve a reviewed export, transformation, backup, and explicit import process.
+- Avoid using `Base.metadata.create_all()` against a deployed database as a substitute for proper migrations.
+- Do not delete the `clawintel_postgres` Docker volume to reset the database unless you intentionally want to destroy its stored data and have appropriate backups.
+- The historical MongoDB database is not automatically imported into the current PostgreSQL system.
+- Any migration from the previous database should involve a reviewed export, transformation, backup, and explicit import process.
 
 ---
 
-# Project Documentation
+## Project Documentation
 
 Additional technical documentation is maintained in the repository.
 
 | Document | Purpose |
-|---|---|
-| `docs/ARCHITECTURE.md` | System architecture and component relationships |
-| `docs/REPOSITORY_AUDIT.md` | Repository review and implementation observations |
-| `docs/RESEARCH_AND_TECHNICAL_DECISIONS.md` | Technical research and architectural decisions |
-| `.env.example` | Environment configuration reference |
+| --- | --- |
+| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | System architecture and component relationships |
+| [`docs/REPOSITORY_AUDIT.md`](docs/REPOSITORY_AUDIT.md) | Repository review and implementation observations |
+| [`docs/RESEARCH_AND_TECHNICAL_DECISIONS.md`](docs/RESEARCH_AND_TECHNICAL_DECISIONS.md) | Technical research and architectural decisions |
+| [`docs/WALLET_AND_TRADING.md`](docs/WALLET_AND_TRADING.md) | Wallet identity and Trading Room workflows |
+| [`docs/API_REFERENCE.md`](docs/API_REFERENCE.md) | Backend API reference |
+| [`docs/DATABASE_SCHEMA.md`](docs/DATABASE_SCHEMA.md) | Database schema and relationships |
+| [`.env.example`](.env.example) | Environment configuration reference |
 
 These documents complement this README with deeper engineering details.
 
 ---
 
-# Contributing
+## Contributing
 
-Zecto is an evolving project, and contributions that improve its reliability, intelligence capabilities, and user experience are welcome.
+Zecto is an evolving project, and contributions that improve its reliability, analytical capabilities, agent collaboration, and user experience are welcome.
 
 Areas where contributions may be valuable include:
 
-- AI agent development.
-- Blockchain integrations.
-- Market-data integrations.
-- Backend engineering.
-- Frontend development.
-- Agent orchestration.
-- Database engineering.
-- Testing and quality assurance.
-- Security engineering.
-- Documentation.
+- AI agent development
+- Multi-agent orchestration
+- Agent-to-agent communication
+- External AI agent integrations
+- Financial-market data integrations
+- Blockchain integrations
+- Stock-market data integrations
+- Backend engineering
+- Frontend development
+- Database engineering
+- Testing and quality assurance
+- Security engineering
+- Documentation
 
 When contributing:
 
 1. Understand the existing architecture before making structural changes.
-2. Keep agent responsibilities clearly defined.
+2. Keep internal agent responsibilities clearly defined.
 3. Preserve the separation between War Room and Trading Room.
-4. Avoid presenting simulated functionality as live functionality.
-5. Keep secrets out of source control.
-6. Use database migrations for schema changes.
-7. Include appropriate tests for new functionality.
-8. Document significant architectural decisions.
+4. Treat external-agent responses as untrusted information.
+5. Do not grant external agents unrestricted internal permissions.
+6. Keep secrets out of source control.
+7. Use database migrations for schema changes.
+8. Include appropriate tests for new functionality.
+9. Document significant architectural decisions.
 
 ---
 
-# Disclaimer
+## Disclaimer
 
-Zecto is an experimental cryptocurrency intelligence and research platform.
+Zecto is an evolving autonomous AI system for financial-market analysis and research.
 
-Information and assessments generated by its AI agents are provided for informational and educational purposes only.
+Information, assessments, and forecasts generated by its internal and external AI agents are provided for informational and educational purposes only.
 
 Nothing produced by Zecto constitutes financial advice, investment advice, or a guarantee of future market performance.
 
-Market data may be incomplete, delayed, inaccurate, or unavailable. AI-generated assessments may contain errors.
+Market data may be incomplete, delayed, inaccurate, or unavailable. AI-generated assessments and forecasts may contain errors.
 
-Simulated wallet balances, quotes, and trades do not represent real cryptocurrency holdings or confirmed blockchain transactions.
+The $10,000 virtual allocation provided to each verified Trading Room account is an application balance. It does not represent deposited funds, ownership of real assets, or confirmed blockchain transactions.
 
 Users are responsible for independently verifying information and making their own financial decisions.
 
-Always conduct your own research and understand the risks associated with digital assets.
+Always conduct your own research and understand the risks associated with financial markets and digital assets.
 
 ---
 
-# Project Links
+## Project Links
 
-**GitHub Repository:**  
-https://github.com/sediq247/Claw-Intel
-
-**Project Website:**  
-https://clawintel-page.vercel.app
+- **GitHub Repository:** <https://github.com/sediq247/Claw-Intel>
+- **Project Website:** <https://clawintel-page.vercel.app>
 
 ---
 
-# The Future of Cryptocurrency Intelligence
+<div align="center">
 
-We believe the future of cryptocurrency intelligence will be collaborative.
+## The Future of Autonomous Financial Intelligence
 
-Not one model trying to know everything.
+We believe the future of financial-market analysis will increasingly involve autonomous AI systems that collaborate rather than operate in isolation.
 
-Not another dashboard filled with numbers.
+Not one model trying to perform every responsibility.
+Not disconnected tools presenting isolated information.
 
-But specialized intelligence systems that observe, investigate, reason, challenge, and learn to work together.
+But specialized AI agents working together, supported by external AI agents, to observe markets, conduct research, exchange findings, challenge perspectives, and develop market forecasts.
 
-A team where different perspectives matter. Where conclusions can be questioned. Where evidence matters more than confidence. And where humans remain part of the process.
+A system where different analytical responsibilities matter.
+Where internal and external agents can contribute different perspectives.
+Where conclusions can be questioned.
+Where evidence matters more than confidence.
+And where humans remain part of the process.
 
-That is the idea behind Zecto.
+That is the direction behind Zecto.
 
-**Six agents. Different minds. One intelligence organization.**
+**Zecto — A Collaborative Autonomous AI Swarm platform for Financial Markets Analysis and Prediction.**
 
-*Built with precision. Operates with purpose. Never stops learning.*
+Zecto © 2026
 
-**Zecto © 2026**
+</div>

@@ -11,7 +11,7 @@ import aiohttp
 load_dotenv()
 
 
-from agents.llm_client import llm
+from Legacy.agents.llm_client import llm
 gemini = llm if llm.is_available else None
 if not gemini:
     print("⚠️ Agent: No LLM providers available. Running fallback mode.")
@@ -670,7 +670,7 @@ class InvestigatorAgent:
                                      predicted_outcome: str, confidence: float, reasoning: str,
                                      upstream_data: dict) -> tuple:
         """Use multi-LLM to refine creator outcome prediction."""
-        from agents.llm_client import llm
+        from Legacy.agents.llm_client import llm
         if not llm.is_available:
             return predicted_outcome, confidence, reasoning
 
@@ -800,7 +800,7 @@ Requirements:
 7. Sound like an investigator who trusts patterns over single data points"""
 
         try:
-            from agents.llm_client import llm
+            from Legacy.agents.llm_client import llm
             text = await llm.generate(
                 contents=f"{system_prompt}\n\n{user_prompt}",
                 temperature=0.85,

@@ -25,7 +25,7 @@ from .config import get_settings
 from .database import engine, get_db
 from .models import AgentJob, AgentMemory, AutonomousSchedule, BrowserSession, ConversationMessage, DurableEvent, Investigation, InvestigationFinding, LLMUsage, MarketForecast, PaperAccount, PaperOrder, PaperPosition, PaperTransfer, PriceAlert, PriceAlertEvent, ProviderDailyBudget, TelegramAccount, TelegramLinkChallenge, TelegramOutbox, TradingChat, User, WalletChallenge, WalletIdentity, WatchlistEntry
 from .evidence import Evidence
-from .market_data import autonomous_loop, fetch_discovery_candidates, fetch_token_observation, WAR_ROOM_CHAIN_IDS
+from .market_data import autonomous_loop, enrich_observation, fetch_discovery_candidates, fetch_token_observation, WAR_ROOM_CHAIN_IDS
 from .orchestration import _reported_cost, run_human_challenge, run_investigation, run_trading_roundtable
 from .price_alerts import price_alert_loop
 from .telegram import configure_webhook, handle_update, new_link_token, telegram_api, telegram_delivery_loop, telegram_polling_loop, token_digest
@@ -2143,6 +2143,7 @@ async def trading_message(body: MessageInput, session: BrowserSession = Depends(
         try:
             async with httpx.AsyncClient(timeout=httpx.Timeout(20, connect=5)) as client:
                 candidates = await fetch_discovery_candidates(client, per_feed=1)
+                candidates = [await enrich_observation(client, item, settings) for item in candidates[:4]]
             snapshot = []
             for candidate in candidates[:4]:
                 symbol = re.sub(r"[^A-Za-z0-9._-]", "", str(candidate.get("symbol") or "Unknown"))[:32]
@@ -2157,6 +2158,20 @@ async def trading_message(body: MessageInput, session: BrowserSession = Depends(
                     "buys_1h": candidate.get("buys_1h"), "sells_1h": candidate.get("sells_1h"),
                     "discovery_feeds": [str(feed)[:32] for feed in candidate.get("discovery_feeds", [])[:4]],
                     "observed_at": candidate.get("provider_retrieved_at"),
+                    "coingecko_status": candidate.get("coingecko_status"),
+                    "coingecko_market_cap_usd": candidate.get("coingecko_market_cap_usd"),
+                    "coingecko_ath_usd": candidate.get("coingecko_ath_usd"),
+                    "chain_rpc_status": candidate.get("chain_rpc_status"),
+                    "chain_contract_code_present": candidate.get("chain_contract_code_present"),
+                    "eip1967_proxy_indicator": candidate.get("eip1967_proxy_indicator"),
+                    "eip1967_slots_status": candidate.get("eip1967_slots_status"),
+                    "evm_token_symbol": candidate.get("evm_token_symbol"),
+                    "evm_token_decimals": candidate.get("evm_token_decimals"),
+                    "evm_token_total_supply": candidate.get("evm_token_total_supply"),
+                    "solana_mint_authority": candidate.get("solana_mint_authority"),
+                    "solana_freeze_authority": candidate.get("solana_freeze_authority"),
+                    "solana_token_supply": candidate.get("solana_token_supply"),
+                    "rpc_observed_at": candidate.get("chain_rpc_retrieved_at"),
                 })
             if snapshot:
                 shared_context = (

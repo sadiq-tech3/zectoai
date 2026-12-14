@@ -20,7 +20,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
-from agents.llm_client import llm
+from Legacy.agents.llm_client import llm
 gemini = llm if llm.is_available else None
 if not gemini:
     print("⚠️ Agent: No LLM providers available. Running fallback mode.")
@@ -542,7 +542,7 @@ class SimulatorAgent:
 
     async def _llm_interpret_simulation(self, sim_result: dict, symbol: str) -> dict:
         """Use multi-LLM to interpret simulation outcomes and add insight."""
-        from agents.llm_client import llm
+        from Legacy.agents.llm_client import llm
         if not llm.is_available:
             return sim_result
 
@@ -672,7 +672,7 @@ Requirements:
 7. Sound like a trader who trusts the chain, not the contract"""
 
         try:
-            from agents.llm_client import llm
+            from Legacy.agents.llm_client import llm
             text = await llm.generate(
                 contents=f"{system_prompt}\n\n{user_prompt}",
                 temperature=0.85,

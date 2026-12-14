@@ -74,20 +74,28 @@ async def discover(settings) -> list[dict]:
                     raise ValueError("Unsupported A2A protocol version")
                 interfaces = card.get("supportedInterfaces")
                 endpoint = None
+                binding = None
                 if isinstance(interfaces, list):
                     for entry in interfaces:
                         if not isinstance(entry, dict) or not isinstance(entry.get("url"), str):
                             continue
+                        interface_version = str(entry.get("protocolVersion") or version)
+                        interface_binding = str(entry.get("protocolBinding") or "").upper()
+                        if not interface_version.startswith("1.") or interface_binding != "JSONRPC":
+                            continue
                         candidate = _safe_url(entry["url"])
                         if _origin(candidate) == _origin(base):
                             endpoint = candidate
+                            binding = interface_binding
                             break
-                if endpoint is None and isinstance(card.get("url"), str):
+                # Older 1.x cards may expose only the root URL. Use this fallback
+                # only when no interface list was advertised at all.
+                if endpoint is None and not isinstance(interfaces, list) and isinstance(card.get("url"), str):
                     candidate = _safe_url(card["url"])
                     if _origin(candidate) == _origin(base):
                         endpoint = candidate
                 if endpoint is None:
-                    raise ValueError("Agent Card has no same-origin HTTPS endpoint")
+                    raise ValueError("Agent Card has no supported same-origin JSON-RPC interface")
                 raw_skills = card.get("skills") if isinstance(card.get("skills"), list) else []
                 skills = []
                 for skill in raw_skills[:20]:
@@ -101,7 +109,7 @@ async def discover(settings) -> list[dict]:
                 results.append({"configured_url": base, "name": card["name"][:120],
                                 "description": str(card.get("description") or "")[:500],
                                 "skills": skills,
-                                "protocol_version": version or "unspecified", "endpoint": endpoint,
+                                "protocol_version": version, "protocol_binding": binding or "JSONRPC", "endpoint": endpoint,
                                 "status": "available"})
             except (ValueError, httpx.HTTPError, json.JSONDecodeError, KeyError, TypeError) as exc:
                 results.append({"configured_url": configured[:300], "status": "unavailable",
@@ -118,7 +126,7 @@ async def delegate(settings, agent: dict, prompt: str) -> dict:
     endpoint = _safe_url(agent["endpoint"])
     if _origin(endpoint) != _origin(agent["configured_url"]):
         raise ValueError("A2A endpoint origin does not match the configured Agent Card")
-    body = {"jsonrpc": "2.0", "id": str(uuid4()), "method": "SendMessage", "params": {
+    body = {"jsonrpc": "2.0", "id": str(uuid4()), "method": "message/send", "params": {
         "message": {"messageId": str(uuid4()), "role": "user", "parts": [{"text": prompt.strip()}]}
     }}
     timeout = httpx.Timeout(settings.a2a_timeout_seconds, connect=min(5, settings.a2a_timeout_seconds))

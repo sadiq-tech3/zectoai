@@ -296,7 +296,7 @@ function TradingRoom({wallet, walletLoading, streamingMessage}: {wallet?: Wallet
   return <div className="page-content trading-chat-page">
     <header className="trading-chat-top">
       <div className="trading-chat-title">
-        <span className="eyebrow">CLAW INTEL · TRADING ROOM</span>
+        <span className="eyebrow">ZECTO · TRADING ROOM</span>
         <h1>Trading Room</h1>
         <p>Work with six agents using current market evidence and your private paper portfolio.</p>
       </div>

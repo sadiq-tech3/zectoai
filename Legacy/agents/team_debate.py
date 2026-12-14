@@ -18,7 +18,7 @@ import time
 from typing import Any, Dict, List, Optional
 
 try:
-    from agents.llm_client import llm
+    from Legacy.agents.llm_client import llm
     HAS_LLM = True
 except ImportError:
     llm = None

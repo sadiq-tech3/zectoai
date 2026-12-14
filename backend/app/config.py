@@ -37,6 +37,17 @@ class Settings(BaseSettings):
     exa_api_key: str | None = None
     exa_daily_call_budget: int = Field(default=20, ge=1, le=100000)
     alpha_vantage_api_key: str | None = None
+    # Optional adapter credentials; they remain unused until the matching
+    # provider integration is implemented and explicitly enabled.
+    blockscout_api_key: str | None = None
+    etherscan_api_key: str | None = None
+    helius_api_key: str | None = None
+    fred_api_key: str | None = None
+    jupiter_api_key: str | None = None
+    sec_edgar_user_agent: str | None = None
+    tenderly_access_key: str | None = None
+    tenderly_account_id: str | None = None
+    tenderly_project: str | None = None
     alpha_vantage_daily_call_budget: int = Field(default=20, ge=1, le=100000)
     alpha_vantage_license_status: str = Field(
         default="disabled", pattern="^(disabled|personal_noncommercial|commercial_authorized)$",

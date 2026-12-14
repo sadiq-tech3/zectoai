@@ -20,7 +20,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
-from agents.llm_client import llm
+from Legacy.agents.llm_client import llm
 gemini = llm if llm.is_available else None
 if not gemini:
     print("⚠️ Agent: No LLM providers available. Running fallback mode.")
@@ -362,7 +362,7 @@ class WatcherAgent:
 
     async def _llm_attention_note(self, event: "TokenEvent") -> str:
         """Optional LLM note on why this token deserves attention."""
-        from agents.llm_client import llm
+        from Legacy.agents.llm_client import llm
         if not llm.is_available:
             return ""
 
@@ -456,7 +456,7 @@ class WatcherAgent:
         )
 
         try:
-            from agents.llm_client import llm
+            from Legacy.agents.llm_client import llm
             text = await llm.generate(
                 contents=f"{system_prompt}\n\n{user_prompt}",
                 temperature=0.85,
